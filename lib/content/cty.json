@@ -1,0 +1,46 @@
+{
+  "kenya": {
+    "n": "Kenya",
+    "title": "Logistics & Ecommerce Fulfilment in Kenya | Timely",
+    "desc": "Warehousing, ecommerce fulfilment, order management and business delivery in Kenya. Check supported locations and request a quote.",
+    "h1": "Logistics and fulfilment services in Kenya.",
+    "p1": "Stock receiving, inventory records, order processing, packing, dispatch and delivery coordination: one connected logistics workflow for businesses serving customers in Kenya.",
+    "p2": "Our team assesses your order volumes, product profile, storage needs and delivery locations before agreeing an operating arrangement.",
+    "svc": [
+      "Warehousing and inventory management",
+      "Ecommerce order fulfilment, picking and packing",
+      "Order confirmation and processing support",
+      "Last-mile delivery coordination",
+      "Cash-on-delivery reconciliation and remittance coordination",
+      "Returns and reverse logistics",
+      "Upcountry distribution, subject to destination coverage"
+    ],
+    "cov": "Service availability and delivery timelines vary by destination and service type. Contact Timely with your pickup location, delivery towns and expected order volumes so we can confirm current coverage, available service options and estimated transit times.",
+    "ct": "A logistics partner for your business",
+    "cd": "Our focus is to make your fulfilment process easier to follow, with agreed workflows, operational updates and reporting. We define responsibilities, service levels and communication before operations begin.",
+    "c1": "Request a Kenya logistics quote",
+    "c2": "Contact the Kenya team"
+  },
+  "uganda": {
+    "n": "Uganda",
+    "title": "Logistics & Ecommerce Fulfilment in Uganda | Timely",
+    "desc": "Logistics, fulfilment and business delivery support in Uganda. Confirm availability by location and request a quote.",
+    "h1": "Logistics and fulfilment services in Uganda.",
+    "p1": "A more organised way to manage stock, process orders and coordinate deliveries in Uganda, with visibility of your logistics while you focus on customers.",
+    "p2": "From inventory receiving and order preparation to last-mile delivery coordination, COD reporting and returns, we discuss a service arrangement based on your products, order volumes and delivery destinations.",
+    "svc": [
+      "Warehousing and inventory coordination, subject to facility availability",
+      "Ecommerce fulfilment and order processing",
+      "Customer order confirmation and delivery detail checks",
+      "Last-mile delivery coordination in supported locations",
+      "COD collection reporting and reconciliation under agreed terms",
+      "Returns and reverse logistics",
+      "Distribution to upcountry destinations where service is available"
+    ],
+    "cov": "Coverage and transit times depend on the destination, route, handover arrangement and operational availability. Share your pickup point and delivery destinations with our team so we can confirm the available service and expected timelines.",
+    "ct": "Let's plan your Uganda logistics requirements",
+    "cd": "Whether you need support with one part of your fulfilment process or a broader delivery operation, Timely can help you assess the workflow and agree the right service arrangement.",
+    "c1": "Request a Uganda logistics quote",
+    "c2": "Contact the Uganda team"
+  }
+}

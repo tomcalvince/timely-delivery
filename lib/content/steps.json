@@ -1,0 +1,26 @@
+[
+  [
+    "Receive",
+    "We receive your stock or order information and record the details required for fulfilment."
+  ],
+  [
+    "Organise",
+    "Products are registered and managed so that stock and order information can be followed through the process."
+  ],
+  [
+    "Confirm",
+    "Where required, customers are contacted to confirm order details and delivery information."
+  ],
+  [
+    "Pick and pack",
+    "Confirmed orders are prepared for dispatch according to the agreed handling and packaging instructions."
+  ],
+  [
+    "Dispatch and deliver",
+    "Orders are handed over for delivery through the appropriate service route and destination network."
+  ],
+  [
+    "Report and reconcile",
+    "Delivery updates, stock movement and agreed COD information are made available through the reporting process."
+  ]
+]

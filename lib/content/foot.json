@@ -1,0 +1,90 @@
+[
+  [
+    "Company",
+    [
+      [
+        "about",
+        "About Timely"
+      ],
+      [
+        "industries",
+        "Industries"
+      ],
+      [
+        "resources",
+        "Resources"
+      ],
+      [
+        "contact",
+        "Contact"
+      ],
+      [
+        "faq",
+        "FAQ"
+      ]
+    ]
+  ],
+  [
+    "Services",
+    [
+      [
+        "warehousing",
+        "Warehousing & Inventory Management"
+      ],
+      [
+        "fulfilment",
+        "Ecommerce Fulfilment"
+      ],
+      [
+        "last-mile",
+        "Last-mile Delivery"
+      ],
+      [
+        "order-management",
+        "Order Management & Confirmation"
+      ],
+      [
+        "cod",
+        "Cash-on-Delivery Management"
+      ],
+      [
+        "returns",
+        "Returns & Reverse Logistics"
+      ],
+      [
+        "upcountry",
+        "Upcountry Distribution"
+      ]
+    ]
+  ],
+  [
+    "Client tools",
+    [
+      [
+        "track",
+        "Track a shipment"
+      ],
+      [
+        "login",
+        "Client login"
+      ],
+      [
+        "quote",
+        "Request a quote"
+      ]
+    ]
+  ],
+  [
+    "Markets",
+    [
+      [
+        "kenya",
+        "Kenya"
+      ],
+      [
+        "uganda",
+        "Uganda"
+      ]
+    ]
+  ]
+]

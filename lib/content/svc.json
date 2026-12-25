@@ -1,0 +1,255 @@
+[
+  {
+    "k": "warehousing",
+    "t": "Warehousing & Inventory Management",
+    "short": "Keep your products organised with stock receiving, registration, storage coordination and inventory reporting. We help you maintain visibility of the goods entrusted to our operation.",
+    "title": "Warehousing & Inventory Management in Kenya | Timely",
+    "desc": "Stock receiving, product registration, storage coordination and inventory reporting for businesses using Timely. Ask about availability.",
+    "h1": "Warehousing and inventory management.",
+    "sub": "Give your stock a more organised home.",
+    "p1": "Your inventory is central to your business. When products are difficult to locate, stock movements are not recorded consistently or order preparation is disconnected from inventory records, fulfilment becomes harder to manage.",
+    "p2": "Timely's warehousing and inventory management support helps businesses organise the stock that feeds their order fulfilment and delivery operations, according to the agreed process.",
+    "pts": [
+      [
+        "Stock receiving and checks",
+        "We receive incoming products and record the details agreed with your business. Where required, quantities and visible product condition can be checked against the supplied receiving information."
+      ],
+      [
+        "Product registration",
+        "Product or SKU details can be recorded to support identification and order preparation. Fields and labelling are agreed during onboarding."
+      ],
+      [
+        "Inventory visibility",
+        "Stock records and movement reports help your team follow the inventory handled through the operation."
+      ],
+      [
+        "Order preparation",
+        "Stock can be picked and prepared for dispatch in line with confirmed order instructions and agreed handling requirements."
+      ],
+      [
+        "Reporting",
+        "We provide agreed stock and operational reports to support business visibility and reconciliation."
+      ]
+    ],
+    "note": "Every product has different storage and handling requirements. Share your product type, expected stock levels, dimensions, handling instructions and estimated order volumes so that we can assess suitability and available capacity.",
+    "cta": "Request warehousing information"
+  },
+  {
+    "k": "fulfilment",
+    "t": "Ecommerce Fulfilment",
+    "short": "Move orders from inventory to dispatch through a coordinated process covering order receipt, picking, packing and delivery handover.",
+    "title": "Ecommerce Fulfilment in Kenya & Uganda | Timely",
+    "desc": "Outsource ecommerce fulfilment: stock receiving, order processing, picking, packing, dispatch and delivery reporting in Kenya and Uganda.",
+    "h1": "Ecommerce fulfilment that keeps orders moving.",
+    "sub": "From stored stock to customer order, handled with care.",
+    "p1": "Growing an online business means managing products, orders, customers and deliveries at the same time. As order volumes increase, fulfilment can take time away from sales, customer service and business development.",
+    "p2": "Timely's ecommerce fulfilment brings the operational steps behind each order into one coordinated process, based on the workflow agreed with your business.",
+    "pts": [
+      [
+        "Receive and organise inventory",
+        "We record products and stock information using the agreed receiving and registration process."
+      ],
+      [
+        "Process orders",
+        "Orders are received through the agreed channel or system and checked for the information needed to prepare them."
+      ],
+      [
+        "Pick and pack",
+        "Items are selected and packed according to order details and your packaging or handling instructions."
+      ],
+      [
+        "Dispatch",
+        "Prepared orders are handed over for delivery using the agreed service option and destination route."
+      ],
+      [
+        "Track and report",
+        "Order status and fulfilment activity are recorded and shared through the agreed reporting process."
+      ],
+      [
+        "Returns support",
+        "Where included in your arrangement, returned or undelivered items can be routed and recorded according to the returns procedure."
+      ]
+    ],
+    "note": "Whether you process a steady flow of daily orders or experience seasonal peaks, we can discuss the operating model, stock profile, order volumes, packaging needs and delivery destinations required for your business.",
+    "cta": "Get an ecommerce fulfilment quote"
+  },
+  {
+    "k": "last-mile",
+    "t": "Last-mile Delivery",
+    "short": "Get orders closer to your customers through delivery coordination in the locations Timely serves across Kenya and Uganda.",
+    "title": "Last-Mile Delivery for Businesses | Kenya & Uganda",
+    "desc": "Last-mile delivery for ecommerce and business orders in supported locations across Kenya and Uganda. Request a delivery plan.",
+    "h1": "Last-mile delivery for business orders.",
+    "sub": "The final leg of delivery matters.",
+    "p1": "The delivery experience is often the moment customers remember most. A clear handover, accurate address information and timely communication can make the difference between a smooth order and a frustrating one.",
+    "p2": "Timely coordinates delivery according to the destination, parcel information, selected service and operational availability.",
+    "pts": [
+      [
+        "Business and ecommerce deliveries",
+        "Delivery support for orders generated by online sellers, retailers and other businesses."
+      ],
+      [
+        "Destination-based options",
+        "We help identify an appropriate delivery option based on the customer's location and the service available there."
+      ],
+      [
+        "Delivery updates",
+        "Order progress and delivery outcomes are recorded through the agreed status and reporting process."
+      ],
+      [
+        "Proof of delivery",
+        "Where supported by the selected delivery process, delivery confirmation can be captured and shared with the client."
+      ],
+      [
+        "Exception handling",
+        "Failed attempts, unavailable customers or address issues are managed through the agreed escalation and return procedure."
+      ]
+    ],
+    "note": "Same-day and upcountry options may be available for selected destinations. Timelines depend on order cut-off, pickup point, destination, service selected and daily operating conditions. Contact us to confirm availability before promising a delivery date to your customer.",
+    "cta": "Discuss your delivery requirements"
+  },
+  {
+    "k": "order-management",
+    "t": "Order Management & Confirmation",
+    "short": "Support your order workflow with customer confirmation calls, order checks, processing coordination and status updates.",
+    "title": "Ecommerce Order Management & Confirmation | Timely",
+    "desc": "Order intake, customer confirmation calls, address checks and status updates for ecommerce businesses, coordinated with fulfilment.",
+    "h1": "Order management and customer confirmation.",
+    "sub": "Better organised orders start with better information.",
+    "p1": "An order cannot move smoothly if key details are missing or the customer is not ready to receive it. Confirmation and order checks help identify issues before products are packed and dispatched.",
+    "p2": "The exact workflow is agreed with your team so that the process reflects your products, customer experience and operating rules.",
+    "pts": [
+      [
+        "Order intake",
+        "Receive order information through the agreed system, file or integration method."
+      ],
+      [
+        "Customer confirmation",
+        "Where requested, contact customers to confirm their intention to receive the order and verify relevant details."
+      ],
+      [
+        "Address and contact checks",
+        "Identify missing or unclear delivery information for follow-up."
+      ],
+      [
+        "Order exceptions",
+        "Record cancellations, unreachable customers or changes and communicate them through the agreed channel."
+      ],
+      [
+        "Dispatch coordination",
+        "Pass confirmed order details into the fulfilment and delivery workflow."
+      ],
+      [
+        "Status reporting",
+        "Share agreed order outcomes and exception information with your team."
+      ]
+    ],
+    "note": "Confirmation rules, call attempts, operating hours, languages, scripts and escalation steps are agreed during onboarding, so customers receive consistent communication that reflects your brand.",
+    "cta": "Improve your order workflow"
+  },
+  {
+    "k": "cod",
+    "t": "Cash-on-Delivery Management",
+    "short": "Bring structure to COD operations through collection records, reconciliation reports and agreed remittance procedures.",
+    "title": "Cash on Delivery (COD) Management | Timely",
+    "desc": "Collection records, reconciliation reports and agreed remittance procedures for cash-on-delivery orders in supported markets.",
+    "h1": "Cash-on-delivery management.",
+    "sub": "More visibility across your cash-on-delivery process.",
+    "p1": "Cash on delivery helps businesses serve customers who prefer to pay when an order arrives. It also creates an important responsibility: every collection must be recorded, reconciled and accounted for clearly.",
+    "p2": "Our aim is to give clients a clearer view of delivered orders, amounts collected, exceptions and outstanding items.",
+    "pts": [
+      [
+        "Collection records",
+        "Record COD amounts against the relevant order and delivery outcome through the agreed process."
+      ],
+      [
+        "Order-level reconciliation",
+        "Compare delivery records and reported collections to identify differences or items requiring review."
+      ],
+      [
+        "Reporting",
+        "Share COD reports at the agreed frequency so your team can review the collection position."
+      ],
+      [
+        "Remittance coordination",
+        "Remit reconciled funds through the agreed channels and schedule, subject to the agreed commercial terms and reconciliation approval."
+      ],
+      [
+        "Exceptions and disputes",
+        "Identify missing, disputed or unmatched amounts for investigation and resolution."
+      ]
+    ],
+    "note": "Before service begins, Timely and the client agree on collection responsibilities, reconciliation cut-off, report format, remittance channel, transaction charges, approval process and dispute handling, documented in the service agreement.",
+    "cta": "Discuss COD management"
+  },
+  {
+    "k": "returns",
+    "t": "Returns & Reverse Logistics",
+    "short": "Manage failed deliveries and customer returns with clear handling, stock updates and communication.",
+    "title": "Ecommerce Returns & Reverse Logistics | Timely",
+    "desc": "Manage failed deliveries and customer returns with clear handling, stock updates and status reporting.",
+    "h1": "Returns and reverse logistics.",
+    "sub": "A clear process for orders that come back.",
+    "p1": "Not every delivery reaches its intended customer on the first attempt. Customers may be unavailable, addresses may need clarification or an order may be returned. Without a defined process, returned goods become difficult to trace and reconcile.",
+    "p2": "We support the recording and movement of undelivered or returned items so you can understand what happened and decide the next step.",
+    "pts": [
+      [
+        "Failed delivery handling",
+        "Record unsuccessful delivery outcomes and follow the agreed customer contact and escalation procedure."
+      ],
+      [
+        "Return coordination",
+        "Arrange the return movement of items according to the agreed route and service terms."
+      ],
+      [
+        "Condition and stock updates",
+        "Where included in the service, record returned item condition and update the relevant stock information."
+      ],
+      [
+        "Client communication",
+        "Share return status and exception details through the agreed reporting channel."
+      ],
+      [
+        "Resend or close-out",
+        "Support the next action, such as a new delivery attempt, restocking or order closure, based on client instruction."
+      ]
+    ],
+    "note": "Return eligibility, attempt limits, timelines, inspection requirements and charges are confirmed in the service agreement. Different products may require different handling instructions.",
+    "cta": "Set up a returns process"
+  },
+  {
+    "k": "upcountry",
+    "t": "Upcountry Distribution",
+    "short": "Coordinate deliveries beyond major urban centres through destination-based distribution arrangements.",
+    "title": "Upcountry Distribution in Kenya & Uganda | Timely",
+    "desc": "Coordinate business deliveries beyond major cities with destination-based arrangements and shipment status reporting.",
+    "h1": "Upcountry distribution for business orders.",
+    "sub": "Reach customers beyond the main cities.",
+    "p1": "Serving customers outside major urban centres requires a delivery plan that considers destination, transit arrangements, handovers and local availability.",
+    "p2": "Timely coordinates the movement of parcels beyond main city delivery areas in locations covered by its operating network, and provides shipment status through the agreed process.",
+    "pts": [
+      [
+        "Destination assessment",
+        "Confirm whether the requested town or area is currently serviceable and identify the available delivery option."
+      ],
+      [
+        "Dispatch planning",
+        "Prepare shipments for the appropriate route and handover arrangement."
+      ],
+      [
+        "Transit coordination",
+        "Coordinate movement through the relevant distribution process and service partners where applicable."
+      ],
+      [
+        "Delivery status",
+        "Share available updates and final delivery outcomes with the client."
+      ],
+      [
+        "Remote-area arrangements",
+        "Some destinations may require additional time, a collection point or a special delivery arrangement."
+      ]
+    ],
+    "note": "Transit times vary by destination, dispatch time, route, weather, partner availability and other operating conditions. Ask Timely to confirm current service availability and estimated timelines for your destinations.",
+    "cta": "Check upcountry coverage"
+  }
+]

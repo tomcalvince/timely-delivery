@@ -1,0 +1,9 @@
+{
+  "warehousing": "dark",
+  "fulfilment": "box",
+  "last-mile": "van",
+  "order-management": "data",
+  "cod": "data",
+  "returns": "box",
+  "upcountry": "van"
+}

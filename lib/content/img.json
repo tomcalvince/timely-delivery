@@ -1,0 +1,18 @@
+{
+  "van": [
+    "img/van-parcels.jpg",
+    "A delivery van loaded floor to ceiling with parcels of every size, ready for dispatch."
+  ],
+  "dark": [
+    "img/parcels-dark.jpg",
+    "Black and white view of wrapped and labelled parcels, each with its own numbered tag, waiting to be sorted."
+  ],
+  "box": [
+    "img/box.jpg",
+    "Open kraft gift box with linen inside and a matching lid resting beside it."
+  ],
+  "data": [
+    "img/spreadsheet.jpg",
+    "A hand pointing at printed delivery charts beside a phone showing a calculator."
+  ]
+}
