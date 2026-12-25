@@ -44,6 +44,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--hair)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
 .brand{display:flex;align-items:center;gap:10px;font:600 18px var(--display);letter-spacing:-0.03em;min-height:44px}
+.brand-logo{height:36px;width:auto;display:block;object-fit:contain}
 .links{display:none;align-items:center}
 .links a{font-size:14px;opacity:.8;padding:0 10px;min-height:44px;display:inline-flex;align-items:center;transition:opacity .2s}
 .links a:hover,.links a[aria-current]{opacity:1}
@@ -99,7 +100,7 @@ legend{padding:0;margin-bottom:16px;font:600 24px var(--display);letter-spacing:
 
 <header class="nav">
   <div class="wrap wide nav-in">
-    <a class="brand" href="#home" aria-label="Timely Delivery and Fulfilment, home"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="currentColor"/><path d="M11 13h18M20 13v16" stroke="var(--bg)" stroke-width="4" stroke-linecap="round" fill="none"/></svg>Timely</a>
+    <a class="brand" href="#home" aria-label="Timely Delivery and Fulfilment, home"><img class="brand-logo" id="brand-logo" src="img/logo.light.jpeg" alt="Timely Delivery and Fulfilment" width="160" height="36" decoding="async"></a>
     <nav class="links" id="links" aria-label="Main"></nav>
     <div style="display:flex;align-items:center;gap:8px">
       <a class="btn nav-cta" href="#quote">Request a quote</a>
@@ -116,7 +117,7 @@ legend{padding:0;margin-bottom:16px;font:600 24px var(--display);letter-spacing:
   <div class="wrap narrow stack center" style="gap:20px;text-align:center">
     <h2 class="h-sec">Ready to simplify your logistics?</h2>
     <p class="lead">Tell us what you sell, where your customers are and what support you need. We will discuss an arrangement that fits your volumes.</p>
-    <div class="actions"><a class="btn" href="#quote">Request a business quote</a><a class="tlink" href="#contact">Message us on WhatsApp &rsaquo;</a></div>
+    <div class="actions"><a class="btn" href="#quote">Request a business quote</a><a class="tlink" href="https://wa.me/254742796052" rel="noopener noreferrer">Message us on WhatsApp &rsaquo;</a></div>
   </div>
 </section>
 
@@ -124,7 +125,7 @@ legend{padding:0;margin-bottom:16px;font:600 24px var(--display);letter-spacing:
   <div class="wrap wide" style="padding-block:40px 28px">
     <p class="small" style="max-width:720px;font-size:12px;margin-bottom:28px">Timely Delivery &amp; Fulfilment helps businesses coordinate warehousing, ecommerce fulfilment, order management and last-mile delivery across supported locations in Kenya and Uganda.</p>
     <div class="grid" id="foot-cols" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;padding-bottom:24px;border-bottom:1px solid var(--hair)"></div>
-    <p class="small" style="font-size:12px;margin-top:16px">&copy; 2026 Timely Delivery &amp; Fulfilment &middot; timelydelivery.net</p>
+    <p class="small" style="font-size:12px;margin-top:16px">&copy; 2026 Timely Delivery &amp; Fulfilment &middot; <a href="https://timelydelivery.africa">timelydelivery.africa</a></p>
   </div>
 </footer>
 
@@ -170,6 +171,10 @@ const META={
 };
 const NAV=[["services","Services"],["industries","Industries"],["kenya","Kenya"],["uganda","Uganda"],["resources","Resources"],["about","About"],["contact","Contact"]];
 const FOOT=[["Company",[["about","About Timely"],["industries","Industries"],["resources","Resources"],["contact","Contact"],["faq","FAQ"]]],["Services",SVC.map(s=>[s.k,s.t])],["Client tools",[["track","Track a shipment"],["login","Client login"],["quote","Request a quote"]]],["Markets",[["kenya","Kenya"],["uganda","Uganda"]]]];
+const CONTACT_EMAIL='Enquiries@timelydelivery.africa';
+const CONTACT_HOURS='Mon–Fri, 8:00 AM–5:00 PM (EAT)';
+const contactLine=(label,html)=>`<div><span class="body">${label}: </span>${html}</div>`;
+const contactCard=c=>`<div class="panel stack" style="gap:12px;padding:36px"><h2 class="h-card" style="font-size:28px">${c.title}</h2><div class="stack" style="gap:10px;font-size:17px;line-height:1.55">${c.lines.join('')}</div>${c.footer?`<p class="small">${c.footer}</p>`:''}</div>`;
 
 const $=s=>document.querySelector(s);
 const IMG={
@@ -228,7 +233,7 @@ quote:()=>hero('','Request a tailored logistics quote.','Tell us what you sell, 
 <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center"><button class="btn" type="submit">Submit quote request</button><span class="small">We will discuss availability, procedures, reporting, pricing and onboarding.</span></div>
 </form></div></section>`,
 contact:()=>hero('','Talk to our logistics team.','A question about fulfilment, warehousing, delivery coverage or COD? We will help you find the next step.')+`<section class="sec gray" style="padding-top:64px"><div class="wrap wide"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
-${[["Kenya enquiries","Phone: [KENYA PHONE]\nEmail: [KENYA EMAIL]\nLocation: [KENYA ADDRESS]\nHours: [KENYA BUSINESS HOURS]","Replace with verified details before launch."],["Uganda enquiries","Phone: [UGANDA PHONE]\nEmail: [UGANDA EMAIL]\nLocation: [UGANDA ADDRESS]\nHours: [UGANDA BUSINESS HOURS]","Replace with verified details before launch."],["Prefer WhatsApp?","WhatsApp: [WHATSAPP NUMBER]","Send your business name, the service you need and the locations you want to serve."]].map(c=>`<div class="panel stack" style="gap:12px;padding:36px"><h2 class="h-card" style="font-size:28px">${c[0]}</h2><p style="font-size:17px;line-height:1.8;white-space:pre-line">${c[1]}</p><p class="small">${c[2]}</p></div>`).join('')}</div>
+${[contactCard({title:'Kenya enquiries',lines:[contactLine('Phone',`<a class="tlink" style="font-size:17px;min-height:0" href="tel:+254742796052">+254742796052</a>`),contactLine('Email',`<a class="tlink" style="font-size:17px;min-height:0" href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`),contactLine('Location','CBD Green Court Building, opposite Odeon Cinema'),contactLine('Hours',CONTACT_HOURS)]}),contactCard({title:'Uganda enquiries',lines:[contactLine('Phone',`<a class="tlink" style="font-size:17px;min-height:0" href="tel:+256759824262">+256759824262</a>`),contactLine('Email',`<a class="tlink" style="font-size:17px;min-height:0" href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`),contactLine('Location','Along Bombo Road, Kampala City'),contactLine('Hours',CONTACT_HOURS)]}),contactCard({title:'Prefer WhatsApp?',lines:[contactLine('WhatsApp',`<a class="tlink" style="font-size:17px;min-height:0" href="https://wa.me/254742796052" rel="noopener noreferrer">+254 742 796 052</a>`)],footer:'Send your business name, the service you need and the locations you want to serve.'})].join('')}</div>
 <div class="stack center" style="gap:16px;text-align:center;margin-top:72px"><p class="lead narrow">For pricing or a new arrangement, use the quote form so we can collect the details we need.</p><a class="btn" href="#quote">Request a quote</a></div></div></section>`,
 track:()=>`<section class="sec" style="padding-bottom:120px"><div class="wrap narrow stack" style="gap:24px"><h1 class="h-page" style="font-size:clamp(36px,6vw,64px)">Track your shipment.</h1><p class="lead">Enter the tracking or reference number from the sender or the Timely team to see the latest available update.</p>
 <form id="t-form" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end"><div style="flex:1 1 260px"><label for="t-no">Tracking number</label><input id="t-no" placeholder="Enter your tracking number" required></div><button class="btn" type="submit">Track shipment</button></form>
@@ -272,8 +277,9 @@ $('#burger').addEventListener('click',()=>{const m=$('#menu');m.hidden=!m.hidden
 const root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),tbtn=$('#theme');
 const SUN='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 const MOON='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg>';
+const LOGO_LIGHT='img/logo.light.jpeg',LOGO_DARK='img/logo.dark.jpeg';
 const curTheme=()=>root.dataset.theme||(mq.matches?'dark':'light');
-function syncTheme(){const d=curTheme()==='dark';tbtn.innerHTML=d?SUN:MOON;tbtn.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');}
+function syncTheme(){const d=curTheme()==='dark';tbtn.innerHTML=d?SUN:MOON;tbtn.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');const logo=$('#brand-logo');if(logo)logo.src=d?LOGO_DARK:LOGO_LIGHT;}
 try{const t=localStorage.getItem('timely-theme');if(t==='light'||t==='dark')root.dataset.theme=t;}catch(e){}
 tbtn.addEventListener('click',()=>{const t=curTheme()==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('timely-theme',t);}catch(e){}syncTheme();});
 mq.addEventListener('change',syncTheme);
